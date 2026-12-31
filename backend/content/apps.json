@@ -192,7 +192,7 @@
     "description": "面向犬类行为理解的多模态 AI 平台，结合叫声、表情与姿态分析情绪状态，并提供训练建议。",
     "tags": ["行为识别", "情绪分析", "海外"],
     "pricing": "免费 + 订阅",
-    "url": "https://www.traini.ai/",
+    "url": "https://traini.app/",
     "featured": false
   },
   {
@@ -248,7 +248,7 @@
     "description": "猫咪面部表情分析应用，参考猫科面部表情量表，通过照片辅助主人识别疼痛、压力与不适信号。",
     "tags": ["猫咪健康", "表情识别", "海外"],
     "pricing": "免费试用 / 订阅",
-    "url": "https://tably.ai/",
+    "url": "https://www.sylvester.ai/",
     "featured": false
   },
   {
@@ -528,7 +528,7 @@
     "description": "百度营销旗下的多模态 AIGC 创意平台，覆盖营销文案、图片、视频与数字人内容生产，并持续演进为营销创意智能体。",
     "tags": ["多模态创意", "数字人", "搜索营销"],
     "pricing": "企业服务",
-    "url": "https://aicreater.baidu.com/",
+    "url": "https://qingduo.baidu.com/",
     "featured": false
   },
   {
