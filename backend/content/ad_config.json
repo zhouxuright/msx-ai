@@ -1,0 +1,45 @@
+{
+  "badge": "AD · 品牌广告位",
+  "eyebrow": "美善祥 · AI 实操课程",
+  "title": "AI实操训练营",
+  "subtitle": "从工具上手，到业务落地。",
+  "description": "围绕真实工作场景设计的 AI 实操课程：把提示词、工作流与多模态工具串成一套能复用的方法，边学边做出自己的作品。",
+  "highlights": [
+    "实操导向",
+    "真实场景拆解",
+    "作品驱动"
+  ],
+  "slot": {
+    "label": "AI实操训练营",
+    "href": "#contact",
+    "hint": "留白位 · 按钮文案与链接可替换",
+    "project_type": "AI 实操训练营咨询"
+  },
+  "videos": [
+    {
+      "id": "training-01",
+      "title": "把想法，变成作品",
+      "caption": "AI 生成 · 动态概念片 01",
+      "src": "/media/ads/training-01.mp4",
+      "poster": "/media/ads/training-01.jpg",
+      "alt": "晨光书桌上的笔记本电脑与流动光影"
+    },
+    {
+      "id": "training-02",
+      "title": "让协作，更快一步",
+      "caption": "AI 生成 · 动态概念片 02",
+      "src": "/media/ads/training-02.mp4",
+      "poster": "/media/ads/training-02.jpg",
+      "alt": "团队围绕木桌讨论，空中悬浮着暖色界面卡片"
+    },
+    {
+      "id": "training-03",
+      "title": "让流程，自己跑起来",
+      "caption": "AI 生成 · 动态概念片 03",
+      "src": "/media/ads/training-03.mp4",
+      "poster": "/media/ads/training-03.jpg",
+      "alt": "双手在键盘上敲击，光点从键盘升起组成神经网络"
+    }
+  ],
+  "updated_at": "2026-12-31T09:39:42+00:00"
+}

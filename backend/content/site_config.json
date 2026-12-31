@@ -1,0 +1,107 @@
+{
+  "brand": {
+    "name": "美善祥 AI",
+    "en": "MSX AI",
+    "seal": "祥",
+    "tagline": "AI 应用聚合与定制平台"
+  },
+  "hero": {
+    "eyebrow": "MSX AI · 应用聚合平台",
+    "title_lines": [
+      "让好用的 AI，",
+      "离生活更近一点。"
+    ],
+    "description": "从财经到设计，从恋爱到房子——美善祥把散落在各处的 AI 应用，整理成一份人人看得懂、用得上、也能按需定制的清单。",
+    "primary_cta": "探索七大分类",
+    "secondary_cta": "定制 AI 应用"
+  },
+  "blank_slots": [
+    {
+      "id": "slot-08",
+      "label": "留白位 08",
+      "title": "下一个分类，由你定义",
+      "description": "预留分类扩展位，可接入新的 AI 应用方向与内容。",
+      "cta": "提交分类建议",
+      "href": "#contact",
+      "project_type": "分类共建"
+    },
+    {
+      "id": "slot-09",
+      "label": "留白位 09",
+      "title": "扩展分类位",
+      "description": "支持配置图标、名称与入口链接，无需改动页面代码。",
+      "cta": "联系我们",
+      "href": "#contact",
+      "project_type": "AI 应用定制"
+    },
+    {
+      "id": "slot-10",
+      "label": "留白位 10",
+      "title": "专题 / 活动预留位",
+      "description": "可用于专题策划、活动入口或品牌合作内容。",
+      "cta": "联系我们",
+      "href": "#contact",
+      "project_type": "广告与内容合作"
+    }
+  ],
+  "contact": {
+    "eyebrow": "CONTACT · 联系我们",
+    "title": "想做一个只属于你的 AI 应用？",
+    "description": "告诉我们你的业务场景、目标用户和已有想法。无论是把重复工作交给智能体，还是把 AI 能力装进产品，美善祥都会从需求梳理开始，陪你走到上线。",
+    "steps": [
+      {
+        "no": "01",
+        "title": "需求沟通",
+        "desc": "厘清场景、用户与边界"
+      },
+      {
+        "no": "02",
+        "title": "方案与原型",
+        "desc": "确定范围、路径与体验"
+      },
+      {
+        "no": "03",
+        "title": "开发与上线",
+        "desc": "小步迭代，真实数据验证"
+      },
+      {
+        "no": "04",
+        "title": "持续迭代",
+        "desc": "根据反馈优化与扩展"
+      }
+    ],
+    "response_time": "1 个工作日内",
+    "service_mode": "线上沟通 · 远程交付",
+    "project_types": [
+      "AI 应用定制",
+      "企业效率工具",
+      "行业解决方案",
+      "分类共建",
+      "广告与内容合作",
+      "AI 实操训练营咨询",
+      "其他"
+    ]
+  },
+  "footer": {
+    "note": "聚合真实 AI 应用与实时资讯，所有外部链接均指向对应产品的官方入口。",
+    "sources": [
+      "量子位",
+      "IT之家",
+      "36氪",
+      "虎嗅",
+      "爱范儿",
+      "雷峰网",
+      "钛媒体",
+      "InfoQ",
+      "开源中国",
+      "OpenAI",
+      "Google AI",
+      "DeepMind",
+      "The Verge",
+      "Ars Technica",
+      "Hacker News",
+      "GitHub",
+      "腾讯行情"
+    ]
+  }
+}
